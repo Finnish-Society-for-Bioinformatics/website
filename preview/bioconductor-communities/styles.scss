@@ -57,9 +57,9 @@ a {
   width: auto;
 }
 
-.board-photo {
-  height: 700px;
-  aspect-ratio: 1 / 1;
+img.board-photo {
+  width: clamp(160px, 22vw, 220px);
+  height: clamp(160px, 22vw, 220px);
   object-fit: cover;
   border-radius: 80%;
 }
