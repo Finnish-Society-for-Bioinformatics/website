@@ -4,10 +4,9 @@ title: ""
 css: styles.scss
 search: false
 toc: false
+image: false
 about:
   template: jolla
-  image-shape: round
-  image-width: 17em
   links:
     - text: LinkedIn
       icon: linkedin
