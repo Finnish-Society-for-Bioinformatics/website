@@ -1,0 +1,127 @@
+---
+title: "Bioconductor in Finland"
+description: "The Finnish Bioconductor community"
+toc: false
+# include-after-body: _bioc-map.html
+body-classes: bioc-page
+---
+
+[![](../../images/bioconductor_logo.svg){.bioc-logo fig-alt="Bioconductor logo"}](https://bioconductor.org){target="_blank"}
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-lg-6}
+
+## What is Bioconductor?
+
+[Bioconductor](https://bioconductor.org){target="_blank"} is an open-source,
+open-development project that provides thousands of R packages for the analysis
+and comprehension of biological data, such as genomics, transcriptomics,
+single-cell, proteomics, metabolomics, and microbiome data. Behind the software
+is a welcoming, international community of users and developers who share code,
+teach courses, and meet at conferences.
+
+[Visit Bioconductor](https://bioconductor.org){.btn .btn-dark .rounded-pill
+target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+## The Finnish Bioconductor community
+
+The Finnish Society for Bioinformatics brings together people in Finland who use
+or develop Bioconductor. **Everyone is welcome** — whether you have just
+installed your first package or maintain several of them.
+
+Come and meet the community at the [BioBeers](../events.qmd) and our other
+events. We are also planning Bioconductor-related events, such as hackathons.
+
+Would you like to help organise them? Join the organising committee by
+contacting the society at [fsfbioinf@gmail.com](mailto:fsfbioinf@gmail.com) or
+on [Slack](https://bioinffi.slack.com/){target="_blank"}.
+
+:::
+
+::::
+
+## Who is who
+
+Find Bioconductor people near you and get in touch. Hover over a pin to see who
+it is, and use the city buttons to show only the people based in one city.
+
+Anyone in Finland who uses or develops Bioconductor tools is welcome on the map.
+You do not need to be a member of the Finnish Society for Bioinformatics. If you
+move abroad, you can stay on the map in your new location. Zoom out to see the
+Finnish Bioconductor people around the world.
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+
+source("../../R/render-bioc-map.R")
+```
+
+::::: {.grid .bioc-map-layout}
+
+:::: {.g-col-12 .g-col-lg-8}
+
+::: {role="region" aria-label="Outline map of Finland"}
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+
+render_bioc_outline(
+  path = "../../data/bioconductor_members.yaml",
+  outline_path = "../../data/country_outlines.geojson",
+  height = 550
+)
+```
+
+:::
+
+::::
+
+:::: {.g-col-12 .g-col-lg-4}
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+#| results: asis
+
+cat(render_bioc_people(
+  path = "../../data/bioconductor_members.yaml",
+  height = 550
+))
+```
+
+::::
+
+:::::
+
+## Put yourself on the map
+
+Add yourself to the map, update your details, or remove yourself by opening an
+issue on GitHub. The request is checked automatically, and after a maintainer
+approves it, the map is updated. Only your city is shown on the map, not your
+exact location. All information you provide is public.
+
+::: {.d-flex .flex-wrap .gap-2}
+
+[Add me]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-add.yml){.btn
+.btn-dark .rounded-pill target="_blank"}
+
+[Update my details]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-modify.yml){.btn
+.btn-outline-dark .rounded-pill target="_blank"}
+
+[Remove me]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-remove.yml){.btn
+.btn-outline-dark .rounded-pill target="_blank"}
+
+:::
+
+No GitHub account? Email us at [fsfbioinf@gmail.com](mailto:fsfbioinf@gmail.com)
+and we will make the change for you.
