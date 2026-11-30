@@ -125,7 +125,7 @@ jobs:
 
       - name: Create pull request
         id: pr
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: bioc-map/issue-${{ github.event.issue.number }}
           add-paths: data/bioconductor_members.yaml
