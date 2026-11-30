@@ -43,6 +43,28 @@ on [Slack](https://bioinffi.slack.com/){target="_blank"}.
 
 :::
 
+::: {.g-col-12 .g-col-lg-6}
+
+## Bioconductor Community meeting in 2027
+
+Bioconductor Community meeting will be **held at Bioinformatics Day 2027 in
+Tampere, on 14th May 2027**! Come and learn more about Bioconductor, Finnish
+Society for Bioinformatics and out Communities!
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+## Finnish Bioconductor community
+
+Bioconductor has a
+[Finnish working group](https://workinggroups.bioconductor.org/currently-active-working-groups-committees.html#finnish-bioconductor-community){target="_blank"}!
+This working group supports the Finnish Bioconductor community by giving
+community members opportunities to meet up and by making Bioconductor more
+visible in Finland.
+
+:::
+
 ::::
 
 ## Who is who
@@ -115,10 +137,12 @@ exact location. All information you provide is public.
 [Add me]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-add.yml){.btn
 .btn-dark .rounded-pill target="_blank"}
 
-[Update my details]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-modify.yml){.btn
+[Update my
+details]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-modify.yml){.btn
 .btn-outline-dark .rounded-pill target="_blank"}
 
-[Remove me]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-remove.yml){.btn
+[Remove
+me]({{< var bioc_repo_url >}}/issues/new?template=bioc-map-remove.yml){.btn
 .btn-outline-dark .rounded-pill target="_blank"}
 
 :::
