@@ -73,9 +73,9 @@ Find Bioconductor people near you and get in touch. Hover over a pin to see who
 it is, and use the city buttons to show only the people based in one city.
 
 Anyone in Finland who uses or develops Bioconductor tools is welcome on the map.
-You do not need to be a member of the Finnish Society for Bioinformatics. If you
-move abroad, you can stay on the map in your new location. Zoom out to see the
-Finnish Bioconductor people around the world.
+**You do not need to be a member of the Finnish Society for Bioinformatics.** If
+you move abroad, you can stay on the map in your new location. Zoom out to see
+the Finnish Bioconductor people around the world.
 
 ```{r}
 #| echo: false
