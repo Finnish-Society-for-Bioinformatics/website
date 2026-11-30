@@ -23,8 +23,6 @@ website:
       - href: pages/collaborators.qmd
         text: Collaborators
       - href: pages/society-award.qmd
-        text: Society Award
-      - href: pages/society-award.qmd
         text: Society Reward
       - text: Sub-communities
         menu:
