@@ -25,7 +25,7 @@ about:
 
 [Welcome to the Finnish Society for Bioinformatics!]{.index-hero-title}
 
-[Bioinformatics Day 2027 is scheduled for late spring 2027! Stay
+[Bioinformatics Day 2027 is scheduled for 14th of May 2027 in Tampere! Stay
 tuned!]{.index-hero-subtitle}
 
 [Click here to check out the previous Day!](pages/bioinformatics-day-2026.qmd){.index-hero-link}
