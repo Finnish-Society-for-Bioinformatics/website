@@ -13,7 +13,7 @@ website:
   description: "Finnish Society for Bioinformatics website"
   navbar:
     toggle-position: right
-    logo: images/logo_white.jpg
+    logo: images/logo_white.png
     logo-alt: "Finnish Society for Bioinformatics"
     title: false
     right:
