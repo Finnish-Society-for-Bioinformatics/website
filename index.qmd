@@ -38,6 +38,15 @@ community.
 You don't have to be a bioinformatician—as long as you think bioinformatics is
 as cool as we do!
 
+```{r}
+#| echo: false
+#| results: asis
+
+source("R/render-events.R")
+
+cat(render_event_calendar("data/events.yaml", n = 4))
+```
+
 <!-- Note to myself and anyone else: -->
 
 <!--
@@ -58,53 +67,7 @@ docs if you need to adjust anything
 Also @media is useful to target small devices
 -->
 
-:::: {.index-grid}
-
-::: {.index-column}
-
-![](images/biobeer.png){.img-fluid .w-100}
-
-### BioBeer
-
-```{r}
-#| echo: false
-#| results: asis
-
-source("R/render-events.R")
-
-cat(render_events(path = "data/events.yaml", type = "biobeers"))
-```
-
-[More information](pages/events.qmd){.btn .btn-dark .rounded-pill}
-
-:::
-
-::: {.index-column}
-
-![](images/webinar.png){.img-fluid .w-100}
-
-### BioWebinar
-
-```{r}
-#| echo: false
-#| results: asis
-
-source("R/render-events.R")
-
-cat(render_events("data/events.yaml", type = "webinars"))
-```
-
-::: {.d-flex .gap-2 .justify-content-center}
-
-<!-- [Read the abstract](pages/bioinformatics-webinars.qmd){.btn .btn-dark -->
-<!-- .rounded-pill} -->
-
-[Sign up for the webinar](https://tuni.zoom.us/meeting/register/XmbaHI2YQsuET8nMZDi2nQ){.btn
-.btn-dark .rounded-pill target="_blank"}
-
-:::
-
-:::
+:::: {.index-grid .index-grid--single}
 
 ::: {.index-column}
 

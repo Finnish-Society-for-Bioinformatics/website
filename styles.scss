@@ -40,6 +40,153 @@ https://getbootstrap.com/docs/5.3/layout/breakpoints/
   }
 }
 
+/* Keep the single remaining panel centred below the event calendar */
+.index-grid.index-grid--single {
+  max-width: 24rem;
+  margin: 0 auto;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Upcoming event calendar on the index page */
+.event-calendar {
+  margin: 2.5rem 0 1rem;
+}
+
+.event-calendar a,
+.event-calendar a:hover,
+.event-calendar a:focus {
+  text-decoration: none;
+}
+
+.event-calendar-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+
+  h2 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+}
+
+.event-calendar-all {
+  color: $bioc-blue-dark;
+  font-weight: 600;
+}
+
+.event-calendar-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .event-calendar-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+  .event-calendar-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .event-calendar-list {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  }
+}
+
+.event-calendar-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.5rem;
+  background: var(--bs-body-bg);
+  color: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.event-calendar-link:hover {
+  border-color: $bioc-blue-dark;
+  box-shadow: 0 0.25rem 0.75rem rgba($bioc-blue-dark, 0.15);
+}
+
+.event-calendar-link:focus-visible {
+  outline: 2px solid $bioc-blue-dark;
+  outline-offset: 2px;
+}
+
+.event-calendar-date {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 0.5rem;
+  background: $bioc-blue-dark;
+  color: #fff;
+  line-height: 1;
+}
+
+.event-calendar-day {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.event-calendar-month {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.event-calendar-details {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-align: center;
+}
+
+.event-calendar-type {
+  color: $bioc-blue-dark;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.event-calendar-title {
+  display: -webkit-box;
+  max-height: 2.5em;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.event-calendar-meta {
+  color: var(--bs-body-color);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
 .navbar-logo {
   width: 30%;
   max-height: 30%;
