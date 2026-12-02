@@ -25,7 +25,7 @@
     "href": "pages/bioinformatics-webinars.html",
     "title": "BioWebinars",
     "section": "",
-    "text": "Speaker: Birong Wang\nAffiliation: Eindhoven University of Technology\nTopic: Informing agent-based models with spatial data using convolutional autoencoders\nDate: 7 January 2027, Thursday, 14:00 EET (Europe/Helsinki)\nAbstract: Spatial computational models, such as agent-based models (ABMs), provide powerful in silico tools for studying tumor dynamics. However, their parameterization remains challenging, while imaging data are still underused for directly informing model development. We develop ABMs to investigate regulatory mechanisms in the tumor microenvironment across biological scales. We also develop computational pipelines to analyze and optimize these models, combining imaging data with feature-extraction approaches like convolutional encoders. Our goal is to establish flexible frameworks for ABM development, training, and analysis, enabling spatial models to more effectively incorporate image-derived information and ultimately support the study of oncogenic interactions and drug responses.\nSign up for the webinar"
+    "text": "Speaker: Birong Wang\nAffiliation: Eindhoven University of Technology\nTopic: Informing agent-based models with spatial data using convolutional autoencoders\nDate: Thursday, 7 January 2027\nTime: 14:00 EET (Europe/Helsinki)\nAbstract: Spatial computational models, such as agent-based models (ABMs), provide powerful in silico tools for studying tumor dynamics. However, their parameterization remains challenging, while imaging data are still underused for directly informing model development. We develop ABMs to investigate regulatory mechanisms in the tumor microenvironment across biological scales. We also develop computational pipelines to analyze and optimize these models, combining imaging data with feature-extraction approaches like convolutional encoders. Our goal is to establish flexible frameworks for ABM development, training, and analysis, enabling spatial models to more effectively incorporate image-derived information and ultimately support the study of oncogenic interactions and drug responses.\nSign up for the webinar"
   },
   {
     "objectID": "pages/bioinformatics-webinars.html#past-webinars",
@@ -102,21 +102,28 @@
     "href": "pages/events.html",
     "title": "Events",
     "section": "",
-    "text": "BioBeers are local and casual Bioinformaticians get-togethers.\nHelsinki: 4 December 2026, Friday, 17:30 @ The Cliff Kallio, Siltasaarenkatu 22\nTurku: 4 December 2026, Friday, 16:30-20:00 @ Proffan Kellari, Rehtorinpellonkatu 6\nOulu: 8 December 2026, Tuesday, 16:30 @ Teerenpeli, Kauppurienkatu 8\nTampere: 3 December 2026, Thursday, 18:00 @ Kortteliravintola Kalevan Hertta, Teiskontie 1\nHelsinki BioBeers aims to try different restaurants and bars at each BioBeer. Suggest a place for the next Helsinki BioBeer here.\n\n\n\n\n\n\n\n\nSpeaker: Birong Wang\nAffiliation: Eindhoven University of Technology\nTopic: Informing agent-based models with spatial data using convolutional autoencoders\nDate: 7 January 2027, Thursday, 14:00 EET (Europe/Helsinki)\n\nRead the abstract\nSign up for the webinar"
+    "text": "BioBeers are local and casual Bioinformaticians get-togethers.\nHelsinki: 4 December 2026, Friday17:30 @ The Cliff Kallio, Siltasaarenkatu 22\nTurku: 4 December 2026, Friday16:30-20:00 @ Proffan Kellari, Rehtorinpellonkatu 6\nOulu: 8 December 2026, Tuesday16:30 @ Teerenpeli, Kauppurienkatu 8\nTampere: 3 December 2026, Thursday18:00 @ Kortteliravintola Kalevan Hertta, Teiskontie 1\nHelsinki BioBeers aims to try different restaurants and bars at each BioBeer. Suggest a place for the next Helsinki BioBeer here.\n\n\n\n\n\n\n\n\nSpeaker: Birong Wang\nAffiliation: Eindhoven University of Technology\nTopic: Informing agent-based models with spatial data using convolutional autoencoders\nDate: Thursday, 7 January 2027\nTime: 14:00 EET (Europe/Helsinki)\n\nRead the abstract\nSign up for the webinar\n\n\n\n\n\n\n\nDate: 7 December 2026, Monday\nTime: 18:00-23:00\nLocation: Turku, Circus event space, Electrocity rooftop, Tykistökatu 4"
   },
   {
     "objectID": "pages/events.html#the-biobeers",
     "href": "pages/events.html#the-biobeers",
     "title": "Events",
     "section": "",
-    "text": "BioBeers are local and casual Bioinformaticians get-togethers.\nHelsinki: 4 December 2026, Friday, 17:30 @ The Cliff Kallio, Siltasaarenkatu 22\nTurku: 4 December 2026, Friday, 16:30-20:00 @ Proffan Kellari, Rehtorinpellonkatu 6\nOulu: 8 December 2026, Tuesday, 16:30 @ Teerenpeli, Kauppurienkatu 8\nTampere: 3 December 2026, Thursday, 18:00 @ Kortteliravintola Kalevan Hertta, Teiskontie 1\nHelsinki BioBeers aims to try different restaurants and bars at each BioBeer. Suggest a place for the next Helsinki BioBeer here."
+    "text": "BioBeers are local and casual Bioinformaticians get-togethers.\nHelsinki: 4 December 2026, Friday17:30 @ The Cliff Kallio, Siltasaarenkatu 22\nTurku: 4 December 2026, Friday16:30-20:00 @ Proffan Kellari, Rehtorinpellonkatu 6\nOulu: 8 December 2026, Tuesday16:30 @ Teerenpeli, Kauppurienkatu 8\nTampere: 3 December 2026, Thursday18:00 @ Kortteliravintola Kalevan Hertta, Teiskontie 1\nHelsinki BioBeers aims to try different restaurants and bars at each BioBeer. Suggest a place for the next Helsinki BioBeer here."
   },
   {
     "objectID": "pages/events.html#the-biowebinar",
     "href": "pages/events.html#the-biowebinar",
     "title": "Events",
     "section": "",
-    "text": "Speaker: Birong Wang\nAffiliation: Eindhoven University of Technology\nTopic: Informing agent-based models with spatial data using convolutional autoencoders\nDate: 7 January 2027, Thursday, 14:00 EET (Europe/Helsinki)\n\nRead the abstract\nSign up for the webinar"
+    "text": "Speaker: Birong Wang\nAffiliation: Eindhoven University of Technology\nTopic: Informing agent-based models with spatial data using convolutional autoencoders\nDate: Thursday, 7 January 2027\nTime: 14:00 EET (Europe/Helsinki)\n\nRead the abstract\nSign up for the webinar"
+  },
+  {
+    "objectID": "pages/events.html#complifesci-gala",
+    "href": "pages/events.html#complifesci-gala",
+    "title": "Events",
+    "section": "",
+    "text": "Date: 7 December 2026, Monday\nTime: 18:00-23:00\nLocation: Turku, Circus event space, Electrocity rooftop, Tykistökatu 4"
   },
   {
     "objectID": "pages/events.html#frequently-asked-questions",
