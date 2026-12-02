@@ -33,3 +33,12 @@ webinars:
     date: 2027-01-07
     time: 14:00
     timezone: Europe/Helsinki
+
+    # Other events
+other:
+  - name: CompLifeSci Gala
+    date: 2026-12-07
+    time: 18:00-23:00
+    place: Turku, Circus event space, Electrocity rooftop, Tykistökatu 4
+    image: images/ComplifeSci.jpg
+    status: null

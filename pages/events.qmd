@@ -71,6 +71,15 @@ cat(render_events("../data/events.yaml", type = "webinars"))
 
 ::::
 
+```{r}
+#| echo: false
+#| results: asis
+
+source("../R/render-events.R")
+
+cat(render_other_events("../data/events.yaml"))
+```
+
 :::::
 
 ::: {.text-center .mt-5}
