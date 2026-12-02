@@ -178,6 +178,16 @@ render_other_events <- function(path, max_events = 2) {
                 )
             }
 
+            registration_url <- calendar_text(item$url)
+            if (nzchar(registration_url)) {
+                details <- paste0(
+                    details,
+                    "\n\n[Register](",
+                    registration_url,
+                    "){.btn .btn-dark .rounded-pill target=\"_blank\"}"
+                )
+            }
+
             image <- calendar_text(item$image)
             if (nzchar(image)) {
                 if (!grepl("^https?://", image)) {
@@ -281,10 +291,7 @@ render_calendar_item <- function(entry) {
     } else {
         if (identical(entry$type, "other")) {
             type_label <- "Other"
-            href <- calendar_text(item$url)
-            if (!nzchar(href)) {
-                href <- "pages/events.html"
-            }
+            href <- "pages/events.html"
 
             title <- calendar_text(item$name)
             if (!nzchar(title)) {
