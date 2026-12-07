@@ -108,7 +108,8 @@ format:
 ::: {.text-center .my-5}
 ## Want to collaborate?
 
-We are looking for a sponsor for Bioinformatics Day in Tampere in June 2027.
+We are looking for a sponsor for Bioinformatics Day in Tampere on 14th May
+2027.
 Contact us for more information:
 
 [fsfbioinf@gmail.com](mailto:fsfbioinf@gmail.com)
