@@ -1,13 +1,13 @@
 biobeers:
   - city: Helsinki
-    date: 2026-12-04 # Use ISO format (YYYY-MM-DD)
-    time: 17:30
-    place: The Cliff Kallio, Siltasaarenkatu 22
+    date: null # Use ISO format (YYYY-MM-DD)
+    time: null
+    place: null
     # null by default; use it when the date/time/place/address are unknown
-    status: null
+    status: TBA
 
   - city: Turku
-    date: 2026-12-04
+    date: 2027-01-08
     time: 16:30-20:00
     place: Proffan Kellari, Rehtorinpellonkatu 6
     status: null
@@ -19,10 +19,10 @@ biobeers:
     status: null
 
   - city: Tampere
-    date: 2026-12-03
-    time: 18:00
-    place: Kortteliravintola Kalevan Hertta, Teiskontie 1
-    status: null
+    date: null
+    time: null
+    place: null
+    status: TBA
 
 webinars:
   - speaker: Birong Wang
