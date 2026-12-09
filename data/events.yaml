@@ -1,28 +1,28 @@
 biobeers:
   - city: Helsinki
-    date: 2026-12-04 # Use ISO format (YYYY-MM-DD)
-    time: 17:30
-    place: The Cliff Kallio, Siltasaarenkatu 22
+    date: 2027-01-08 # Use ISO format (YYYY-MM-DD)
+    time: TBA
+    place: TBA
     # null by default; use it when the date/time/place/address are unknown
     status: null
 
   - city: Turku
-    date: 2026-12-04
+    date: 2027-01-08
     time: 16:30-20:00
     place: Proffan Kellari, Rehtorinpellonkatu 6
     status: null
 
   - city: Oulu
-    date: 2026-12-08
-    time: 16:30
-    place: Teerenpeli, Kauppurienkatu 8
-    status: null
+    date: null
+    time: null
+    place: null
+    status: TBA
 
   - city: Tampere
-    date: 2026-12-03
-    time: 18:00
-    place: Kortteliravintola Kalevan Hertta, Teiskontie 1
-    status: null
+    date: null
+    time: null
+    place: null
+    status: TBA
 
 webinars:
   - speaker: Birong Wang
@@ -35,11 +35,11 @@ webinars:
     timezone: Europe/Helsinki
 
     # Other events
-other:
-  - name: CompLifeSci Gala
-    date: 2026-12-07
-    time: 18:00-23:00
-    place: Turku, Circus event space, Electrocity rooftop, Tykistökatu 4
-    image: images/ComplifeSci.jpg
-    url: https://link.webropolsurveys.com/EventParticipation/EventPublic/0fd9ed8d-bec3-4aef-aba9-ca2ec710b729?displayId=Fin3794275
-    status: null
+# other:
+#   - name: null
+#     date: null
+#     time: null
+#     place: null
+#     image: null
+#     url: null
+#     status: TBA
