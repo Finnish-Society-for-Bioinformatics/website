@@ -12,6 +12,21 @@ committee_link <- function(text, url = NULL) {
   sprintf("[%s](%s)", text, url)
 }
 
+#' Formats an advisory board member's title and affiliation.
+#'
+#' @param member Advisory board member data.
+#'
+#' @return Comma-separated title and affiliation.
+advisory_details_line <- function(member) {
+  parts <- c(
+    member$title,
+    member$affiliation
+  )
+  parts <- parts[!is.na(parts) & nzchar(parts)]
+
+  paste(parts, collapse = ", ")
+}
+
 #' Renders an advisory board member's profile icons.
 #'
 #' LinkedIn and website links are shown as Bootstrap icons.
@@ -58,8 +73,8 @@ advisory_profile_icons <- function(member) {
 
 #' Formats an advisory board member as a card.
 #'
-#' @param member List with `name`, `affiliation`, `linkedin`, `website`, and
-#'   `image`.
+#' @param member List with `name`, `title`, `affiliation`, `linkedin`,
+#'   `website`, and `image`.
 #'
 #' @return Markdown card.
 format_advisory_board_member <- function(member) {
@@ -72,11 +87,18 @@ format_advisory_board_member <- function(member) {
     )
   }
 
+  details <- advisory_details_line(member)
+  details_markdown <- if (nzchar(details)) {
+    sprintf("%s\n\n", details)
+  } else {
+    ""
+  }
+
   paste0(
     "::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .text-center}\n\n",
     photo,
     sprintf("**%s**\n\n", member$name),
-    sprintf("%s\n\n", member$affiliation),
+    details_markdown,
     advisory_profile_icons(member),
     "\n\n:::\n\n"
   )
