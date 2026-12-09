@@ -23,7 +23,7 @@ website:
       - href: pages/collaborators.qmd
         text: Collaborators
       - href: pages/society-award.qmd
-        text: Society Reward
+        text: Society Award
       - text: Sub-communities
         menu:
           - href: pages/communities/bioconductor.qmd
