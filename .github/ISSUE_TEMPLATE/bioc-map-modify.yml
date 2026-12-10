@@ -88,6 +88,12 @@ body:
       description: Optional. Your Mastodon handle or a link to your profile. Leave empty to keep the current value, or write `-` to remove it.
       placeholder: https://mstdn.social/@name
   - type: input
+    id: orcid
+    attributes:
+      label: ORCID
+      description: Optional. Your ORCID iD or a link to your ORCID record. Leave empty to keep the current value, or write `-` to remove it.
+      placeholder: 0000-0000-0000-0000
+  - type: input
     id: website
     attributes:
       label: Website
