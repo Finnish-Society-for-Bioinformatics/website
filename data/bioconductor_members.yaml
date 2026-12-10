@@ -22,6 +22,19 @@ members:
     submitted_by: TuomasBorman
     added: '2026-10-14'
     updated: '2026-12-10'
+  - name: Heli Juottonen
+    role: user
+    city: Espoo
+    country: Finland
+    lat: 60.205
+    lon: 24.656
+    title: Data scientist
+    affiliation: CSC - IT Center for Science
+    github: helijuottonen
+    bluesky: helijuottonen.bsky.social
+    submitted_by: helijuottonen
+    added: '2026-12-10'
+    updated: '2026-12-10'
   - name: Leo Lahti
     role: developer
     city: Turku
