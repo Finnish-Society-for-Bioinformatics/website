@@ -6,6 +6,19 @@
 # requests by .github/workflows/bioc-map.yml.
 updated: '2026-12-10'
 members:
+  - name: Anna Kaisanlahti
+    role: user
+    city: Oulu
+    country: Finland
+    lat: 65.0118
+    lon: 25.4702
+    title: Postdoctoral researcher
+    affiliation: University of Oulu/Dartmouth College
+    linkedin: anna-kaisanlahti-1a0744206
+    orcid: 0000-0003-2778-5621
+    submitted_by: AnnaKaisanLahti
+    added: '2026-12-10'
+    updated: '2026-12-10'
   - name: Artur Sannikov
     role: user
     city: Turku
