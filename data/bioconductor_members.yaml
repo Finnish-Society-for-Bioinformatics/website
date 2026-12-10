@@ -99,10 +99,11 @@ members:
     linkedin: TuomasBorman
     bluesky: tuomasborman.bsky.social
     mastodon: https://mastodon.social/@TuomasBorman
+    orcid: 0000-0002-8563-8884
     website: https://tuomasborman.github.io
     submitted_by: TuomasBorman
     added: '2026-10-14'
-    updated: '2026-11-29'
+    updated: '2026-12-10'
   - name: Xin Lai
     role: developer
     city: Tampere
