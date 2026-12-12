@@ -82,6 +82,7 @@ the Finnish Bioconductor people around the world.
 #| warning: false
 #| message: false
 
+source("../../R/orcid.R")
 source("../../R/render-bioc-map.R")
 ```
 

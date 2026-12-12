@@ -43,6 +43,7 @@ this exciting network of bioinformaticians.
 #| output: asis
 #| echo: false
 
+source("../R/orcid.R")
 source("../R/render-board-members.R")
 
 board_members <- yaml::read_yaml("../data/board_members.yaml")
@@ -58,6 +59,7 @@ render_board_members(board_members)
 #| output: asis
 #| echo: false
 
+source("../R/orcid.R")
 source("../R/render-committees.R")
 
 advisory_board <- yaml::read_yaml("../data/advisory_board.yaml")
