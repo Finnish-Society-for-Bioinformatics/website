@@ -14,6 +14,7 @@
 # `valid`, `action`, and `name` in $GITHUB_OUTPUT.
 
 source("R/issues/common.R")
+source("R/orcid.R")
 
 DATA_PATH <- "data/bioconductor_members.yaml"
 
@@ -154,26 +155,9 @@ check_mastodon <- function(value) {
     ))
 }
 
-#' Normalises an ORCID iD or profile URL to the canonical hyphenated form.
+#' Validates an ORCID iD or profile URL and returns the canonical form.
 check_orcid <- function(value) {
-    value <- trimws(value)
-    value <- sub(
-        "^(https?://)?(www\\.)?orcid\\.org/",
-        "",
-        value,
-        ignore.case = TRUE
-    )
-    id <- toupper(gsub("[[:space:]]", "", sub("/$", "", value)))
-    # Also accept an iD without hyphens
-    if (grepl("^[0-9]{15}[0-9X]$", id)) {
-        id <- paste(
-            substr(id, 1, 4),
-            substr(id, 5, 8),
-            substr(id, 9, 12),
-            substr(id, 13, 16),
-            sep = "-"
-        )
-    }
+    id <- normalise_orcid(value)
     if (!grepl("^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$", id)) {
         return(fail(sprintf(
             paste(

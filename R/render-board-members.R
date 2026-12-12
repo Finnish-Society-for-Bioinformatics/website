@@ -24,39 +24,45 @@ board_details_line <- function(member) {
 
 #' Renders the board member's profile icons.
 #'
-#' LinkedIn, GitHub, and website links are shown as Bootstrap icons.
+#' LinkedIn, GitHub, ORCID, and website links are shown as Bootstrap icons.
 #'
 #' @param member Board member data.
 #'
 #' @return HTML icon links.
 board_profile_icons <- function(member) {
-  icon_classes <- c(
-    linkedin = "bi-linkedin",
-    github = "bi-github",
-    website = "bi-globe"
+  icons <- c(
+    linkedin = '<i class="bi bi-linkedin fs-5"></i>',
+    github = '<i class="bi bi-github fs-5"></i>',
+    orcid = orcid_icon(),
+    website = '<i class="bi bi-globe fs-5"></i>'
   )
   icon_labels <- c(
     linkedin = "LinkedIn",
     github = "GitHub",
+    orcid = "ORCID",
     website = "Website"
   )
 
   links <- character(0)
 
-  for (field in names(icon_classes)) {
+  for (field in names(icons)) {
     url <- member[[field]]
 
     if (is.null(url) || is.na(url) || !nzchar(url)) {
       next
     }
 
+    if (field == "orcid") {
+      url <- orcid_profile_url(url)
+    }
+
     links <- c(
       links,
       sprintf(
-        '<a href="%s" aria-label="%s"><i class="bi %s fs-5"></i></a>',
+        '<a href="%s" aria-label="%s">%s</a>',
         url,
         icon_labels[[field]],
-        icon_classes[[field]]
+        icons[[field]]
       )
     )
   }
