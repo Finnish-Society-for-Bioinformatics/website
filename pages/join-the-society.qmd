@@ -29,6 +29,22 @@ Or directly by mobile Pay #25732
 Remember to renew your membership each year by paying the fee again to our
 bank account.
 
+## Membership Benefits
+
+* Access to all events.
+* **Get monthly newsletter.** Be the first one to get news about the Society's
+events.
+* **Get extra visibility.** Having a presentation in an event? Add the
+[Society's
+logo](https://github.com/Finnish-Society-for-Bioinformatics/website/blob/main/images/logo_white.png)
+to your presentation and tag us in social media. We are happy to repost on
+LinkedIn!
+* **Support the Society.** Organizing events is not free. Running the Society
+is not free. We are truly grateful for your monetary support, that is what
+keeps us running.
+
+## Socials
+
 Join also our [Slack channel](https://bioinffi.slack.com/).
 
 We are also looking for collaborators and company sponsors! Contact us at
