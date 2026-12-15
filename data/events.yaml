@@ -1,8 +1,8 @@
 biobeers:
   - city: Helsinki
     date: 2027-01-08 # Use ISO format (YYYY-MM-DD)
-    time: null
-    place: null
+    time: 17:30-
+    place: Street Bar Kallio, Hämeentie 10
     # null by default; use it when the date/time/place/address are unknown
     status: null
 
