@@ -30,13 +30,13 @@ tuned!]{.index-hero-subtitle}
 
 [Click here to check out the previous Day.](pages/bioinformatics-day-2026.qmd){.index-hero-link}
 
-The Finnish Society for Bioinformatics is for everyone interested in
-bioinformatics. Whether you're an experienced researcher, an early-career
-student, a research group, or a company, we warmly welcome you to join our
-community.
+The Finnish Society for Bioinformatics is for everyone interested
+in bioinformatics and computational biology. Whether you're an
+experienced researcher, an early-career student, a research group,
+or a company, we warmly welcome you to join our community.
 
-You don't have to be a bioinformatician—as long as you think bioinformatics is
-as cool as we do!
+You don't have to be a bioinformatician—as long as you think
+bioinformatics and computational biology are as cool as we do!
 
 ```{r}
 #| echo: false
