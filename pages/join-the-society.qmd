@@ -61,9 +61,10 @@ We are also looking for collaborators and company sponsors! Contact us at
 
 ### Do I have to be a Bioinformatician to join?
 
-The Finnish Society for Bioinformatics is aimed for anyone interested in
-bioinformatics. We welcome people from all career stages, and all fields as
-long as you share our passion for bioinformatics.
+The Finnish Society for Bioinformatics is aimed for anyone
+interested in bioinformatics and computational biology. We welcome
+people from all career stages, and all fields as long as you share
+our passion for bioinformatics and computational biology.
 ::::
 
 

@@ -16,11 +16,12 @@ format:
 
 ::: {.g-col-12 .about-text}
 
-The Finnish Society for Bioinformatics was founded in 2006 with the aim of
-bringing together everyone interested in bioinformatics. For almost two decades,
-our mission has remained the same: We aim to support research, share the latest
-scientific discoveries, and provide opportunities for exchanging ideas and
-knowledge.
+The Finnish Society for Bioinformatics was founded in 2006 with
+the aim of bringing together everyone interested in bioinformatics
+and computational biology. For almost two decades, our mission has
+remained the same: We aim to support research, share the latest
+scientific discoveries, and provide opportunities for exchanging
+ideas and knowledge.
 
 We organize regular webinars, seminars, and training sessions. We share job
 opportunities for our society members and host networking and collaboration

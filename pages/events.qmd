@@ -94,10 +94,10 @@ cat(render_other_events("../data/events.yaml"))
 
 ### What is the BioBeer about?
 
-We organize BioBeer to offer bioinformaticians and everyone interested in
-Bioinformatics a possibility to network with like-minded people. It's a great
-opportunity to talk about bioinformatics or just come and meet new people and
-old friends.
+We organize BioBeer to offer everyone interested in bioinformatics
+and computational biology a possibility to network with
+like-minded people. It's a great opportunity to talk about
+bioinformatics or just come and meet new people and old friends.
 
 ::::
 
@@ -105,10 +105,12 @@ old friends.
 
 ### What are the BioWebinars about?
 
-We organize BioWebinars for our members and for everyone interested in
-Bioinformatics as part of our goal to support bioinformatics research, share the
-latest scientific discoveries, and provide opportunities for exchanging ideas
-and knowledge, thus spread open knowledge in bioinformatics.
+We organize BioWebinars for our members and for everyone
+interested in bioinformatics and computational biology as part of
+our goal to support bioinformatics research, share the latest
+scientific discoveries, and provide opportunities for exchanging
+ideas and knowledge, thus spread open knowledge in bioinformatics
+and computational biology.
 
 ::::
 
@@ -127,10 +129,10 @@ available at the restaurants and bars.
 
 ### Who can participate in the webinar?
 
-The webinar is aimed for all bioinformaticians and everyone interested in
-bioinformatics. If you know someone interested in bioinformatics or in the topic
-of a specific webinar, you can share the webinar link with them. Our webinar
-link is always the same.
+The webinar is aimed for everyone interested in bioinformatics and
+computational biology. If you know someone interested in them or
+in the topic of a specific webinar, you can share the webinar link
+with them. Our webinar link is always the same.
 
 ::::
 
