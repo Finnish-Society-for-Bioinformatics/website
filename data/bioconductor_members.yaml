@@ -18,7 +18,7 @@ members:
     orcid: 0000-0003-2778-5621
     submitted_by: AnnaKaisanLahti
     added: '2026-12-10'
-    updated: '2026-12-10'
+    updated: '2026-12-18'
   - name: Artur Sannikov
     role: user
     city: Turku
@@ -71,7 +71,9 @@ members:
     lon: 23.7616
     affiliation: Tampere University
     linkedin: miinavulli
+    orcid: 0009-0009-8292-6563
     submitted_by: MinttuV
+    updated: '2026-12-18'
   - name: Signe Isacson
     role: developer
     city: Turku
@@ -128,7 +130,8 @@ members:
     affiliation: Tampere University
     github: laixn
     linkedin: xin-lai-312b0827
+    orcid: 0000-0003-4913-5822
     website: https://sites.google.com/view/lai-lab
     submitted_by: laixn
     added: '2026-12-01'
-    updated: '2026-12-01'
+    updated: '2026-12-18'
