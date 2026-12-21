@@ -1,4 +1,5 @@
 ---
+pagetitle: "Bioinformatics Day 2026"
 toc: false
 format:
   html:
@@ -19,23 +20,23 @@ In collaboration with:
 :::: {.grid .align-items-center .mt-3}
 
 ::: {.g-col-6 .g-col-md-4 .g-col-lg-2 .text-center}
-![](../images/sp_logo.png){.img-fluid}
+![](../../images/sp_logo.png){.img-fluid}
 :::
 
 ::: {.g-col-6 .g-col-md-4 .g-col-lg-2 .text-center}
-![](../images/HIIT.png){.img-fluid}
+![](../../images/HIIT.png){.img-fluid}
 :::
 
 ::: {.g-col-6 .g-col-md-4 .g-col-lg-2 .text-center}
-![](../images/HiLiFe2.png){.img-fluid}
+![](../../images/HiLiFe2.png){.img-fluid}
 :::
 
 ::: {.g-col-6 .g-col-md-4 .g-col-lg-2 .text-center}
-![](../images/csc.jpg){.img-fluid}
+![](../../images/csc.jpg){.img-fluid}
 :::
 
 ::: {.g-col-6 .g-col-md-4 .g-col-lg-2 .text-center}
-![](../images/elixir.png)
+![](../../images/elixir.png)
 :::
 
 ::::
@@ -51,5 +52,5 @@ forces to organize the Bioinformatics day 2026. We had 3 Keynote speakers, 7
 talks selected from abstract, 3 poster session, countless networking
 opportunities and so much fun! See the highlights below:
 
-{{< video ../videos/Bioinformatics-Day-2026.mp4 >}}
+{{< video ../../videos/Bioinformatics-Day-2026.mp4 >}}
 :::
