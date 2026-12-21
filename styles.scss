@@ -114,7 +114,9 @@ https://getbootstrap.com/docs/5.3/layout/breakpoints/
   border-radius: 0.5rem;
   background: var(--bs-body-bg);
   color: inherit;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
 }
 
 .event-calendar-link:hover {
@@ -233,6 +235,12 @@ img.board-photo.advisory-photo {
 
 .index-hero-subtitle {
   font-size: 2em;
+
+  a {
+    color: inherit;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.15em;
+  }
 }
 
 .index-hero-link {
@@ -461,7 +469,93 @@ img.board-photo.advisory-photo {
   height: 1em;
 }
 
-// Below the map on small screens, so it only needs to be as tall as its content
+// Partner logos on pages/bioinformatics-day-2027.qmd
+.partner-logos {
+  > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.6rem;
+    height: 100%;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  p:first-child {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 80px;
+    width: auto;
+    height: auto;
+  }
+}
+
+// Sponsorship level shown under each partner logo
+.sponsor-level {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+// Keep keynote names exactly centred under the photos
+.keynote .anchorjs-link {
+  display: none;
+}
+
+.keynote-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 1rem;
+  padding: 1rem;
+  // border: 2px dashed var(--bs-border-color);
+  border-radius: 50%;
+  // background: rgba(0, 0, 0, 0.03);
+  color: var(--bs-secondary-color);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+// Date, time, and place on pages/bioinformatics-day-2027.qmd
+.event-facts {
+  margin-top: 1.5rem;
+}
+
+.event-fact {
+  padding: 1rem 1.25rem;
+  background: rgba($bioc-blue-dark, 0.07);
+  border-top: 3px solid $bioc-blue-dark;
+  border-radius: 0.35rem;
+
+  h3 {
+    margin: 0 0 0.35rem;
+    color: $bioc-blue-dark;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+}
+
+// Below the map on small screens
 @media (max-width: 991.98px) {
   .bioc-people {
     height: auto;

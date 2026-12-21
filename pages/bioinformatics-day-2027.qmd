@@ -1,0 +1,189 @@
+---
+pagetitle: "Bioinformatics Day 2027"
+toc: false
+format:
+  html:
+    page-layout: full
+---
+
+::: {.text-center}
+# Bioinformatics Day 2027
+
+## Finland's largest free Bioinformatics Conference
+
+::: {.fs-2}
+In collaboration with:
+:::
+
+:::
+
+:::: {.grid .g-3 .mt-3 .partner-logos}
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+[![](../images/bioinformatics_day_2027/partners/biocodex.jpg){fig-alt="Biocodex logo"}](https://www.biocodex.com/){target="_blank"}
+
+[GOLD]{.sponsor-level}
+:::
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+[![](../images/bioinformatics_day_2027/partners/10x_genomics.jpg){fig-alt="10x Genomics logo"}](https://www.10xgenomics.com/){target="_blank"}
+
+[GOLD]{.sponsor-level}
+:::
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+[![](../images/bioinformatics_day_2027/partners/yrjo_jahnsson_foundation.png){fig-alt="Yrjö Jahnsson Foundation logo"}](https://www.yjs.fi/){target="_blank"}
+
+[GOLD]{.sponsor-level}
+:::
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+Elixir Finland
+
+[SILVER]{.sponsor-level}
+:::
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+Loimu
+
+[SILVER]{.sponsor-level}
+:::
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+[![](../images/bioinformatics_day_2027/partners/arctic_biobank.jpg){fig-alt="Arctic Biobank, University of Oulu logo"}](https://www.oulu.fi/en/university/faculties-and-units/faculty-medicine/northern-finland-birth-cohorts-and-arctic-biobank/arctic-biobank){target="_blank"}
+
+[BRONZE]{.sponsor-level}
+:::
+
+::: {.g-col-6 .g-col-lg-3 .text-center}
+Tampere Biobank
+
+[BRONZE]{.sponsor-level}
+:::
+
+::::
+
+## 14th of May 2027 in Tampere {.text-center}
+
+:::: {.grid .g-3 .mt-2 .event-facts}
+
+::: {.g-col-12 .g-col-md-4 .event-fact}
+### Date
+
+Friday, 14 May 2027
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .event-fact}
+### Time
+
+9:00–18:30, followed by the dinner and afterparty at 18:30–23:00
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .event-fact}
+### Place
+
+Tampere University, Kalevantie 4, Main Building, Auditorium A1
+
+:::
+
+::::
+
+::: {.callout-note}
+## Registration
+
+Registration is not open yet. The registration details, including the deadline
+and the link to the registration form, will be published on this page.
+:::
+
+::: {.callout-note}
+## Abstract submission
+
+There will be an abstract submission for **posters** and **short talks**. The
+call for abstracts, the abstract guidelines and the deadline will be published
+on this page.
+:::
+
+## Keynotes
+
+:::: {.grid .g-4 .mt-2}
+
+::: {.g-col-12 .g-col-md-6 .text-center .keynote}
+[Foto]{.keynote-photo}
+
+### Matti Nykter {.h5}
+
+*Bio*
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .text-center .keynote}
+[Foto]{.keynote-photo}
+
+### Elin Org {.h5}
+
+*Bio*
+:::
+
+::::
+
+## Program
+
+| Time        | Program                                                                         |
+|-------------|---------------------------------------------------------------------------------|
+| 9:00–9:30   | Coffee and registration                                                         |
+| 9:30–9:45   | Opening words                                                                   |
+| 9:45-10:30  | Keynote: Professor Matti Nykter, Tampere University, Finland                    |
+| 10:30-11:15 | Oral presentations from abstracts                                               |
+| 11:15-11:30 | Bioinformatics Day Partners: 10XGenomics & Elixir Finland                       |
+| 11:30-12:45 | Lunch and poster session I                                                      |
+| 12:45-12:50 | Bioinformatics Day Partner: Biocodex                                            |
+| 12:50-13:35 | Keynote: Professor Elin Org, University of Tartu, Estonia                       |
+| 13:35-14:20 | Oral presentations from abstracts                                               |
+| 14:20-15:10 | Coffee and poster session II                                                    |
+| 15:10-15:50 | Oral presentation from abstacts                                                 |
+| 15:50-16:05 | Closing words and poster competition winner                                     |
+| 16:05-      | Annual general meeting of the Finnish Society for Bioinformatics                |
+| 16:05-      | Poster session III                                                              |
+| 18:30       | Networking event and dinner                                                     |
+| 19:00       | Dinner starts                                                                   |
+| 19:45       | Award ceremony of the Biocodex Microbiota Foundation Nordic national grant 2027 |
+| 20:15       | Dessert                                                                         |
+| 23:00       | Doors close                                                                     |
+
+## Venue and how to get there
+
+The Bioinformatics Day will take place in the Main Building (Päätalo) of
+Tampere University at Kalevantie 4, Auditorium A1. The venue is about 800
+m from the Tampere railway station and about 700 m from the Tampere bus
+station.
+
+::: {role="region"}
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+
+source("../R/render-event-map.R")
+
+places <- data.frame(
+  label = c(
+    "Tampere University, Main Building (Päätalo), Auditorium A1",
+    "Tampere railway station",
+    "Tampere bus station"
+  ),
+  type = c("venue", "train", "bus"),
+  # Venue: Kalevantie 4
+  # Railway station: 61°29'54.82"N, 23°46'22.80"E
+  # Bus station: 61°29'36.92"N, 23°46'9.23"E
+  lat = c(61.493848, 61.4985611, 61.49358888),
+  lon = c(23.779424, 23.7730556, 23.76923055)
+)
+
+render_event_map(places, height = 450)
+```
+
+:::
+

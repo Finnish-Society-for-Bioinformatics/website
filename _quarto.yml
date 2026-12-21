@@ -18,7 +18,12 @@ website:
     title: false
     right:
       - href: pages/about.qmd
-      - href: pages/events.qmd
+      - text: Events
+        menu:
+          - href: pages/events.qmd
+            text: All events
+          - href: pages/events/bioinformatics-day-2026.qmd
+            text: Bioinformatics Day 2026
       - href: pages/jobs.qmd
       - href: pages/collaborators.qmd
         text: Collaborators
@@ -32,8 +37,8 @@ website:
         text: Bioinformatics Webinars
       - href: pages/join-the-society.qmd
         text: Join the Society
-      - href: pages/bioinformatics-day-2026.qmd
-        text: Bioinformatics Day 2026
+      - href: pages/bioinformatics-day-2027.qmd
+        text: Bioinformatics Day 2027
 
   page-footer:
     left: |
