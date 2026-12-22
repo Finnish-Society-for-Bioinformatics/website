@@ -527,6 +527,22 @@ img.board-photo.advisory-photo {
   text-align: center;
 }
 
+img.keynote-photo {
+  display: block;
+  padding: 0;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.keynote-bio {
+  margin-top: 0.5rem;
+  text-align: left;
+
+  summary {
+    text-align: center;
+  }
+}
+
 // Date, time, and place on pages/bioinformatics-day-2027.qmd
 .event-facts {
   margin-top: 1.5rem;
