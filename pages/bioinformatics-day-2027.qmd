@@ -1,6 +1,6 @@
 ---
 pagetitle: "Bioinformatics Day 2027"
-toc: false
+toc: true
 format:
   html:
     page-layout: full
